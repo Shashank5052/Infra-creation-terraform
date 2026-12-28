@@ -114,7 +114,7 @@ resource "aws_eks_node_group" "cbz_nodegroup" {
     min_size     = 2
   }
 
-  instance_types = ["c7i-flex.large"]
+  instance_types = ["m7i-flex.large"]
 
   depends_on = [
     aws_iam_role_policy_attachment.eks_worker_node_policy,
