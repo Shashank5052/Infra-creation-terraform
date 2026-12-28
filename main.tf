@@ -4,7 +4,7 @@ region = "ap-northeast-3"
 
 terraform {
    backend "s3" {
-      bucket = "terraform-bucket"
+      bucket = "terraform-bucket-s3-main"
       key    = "state/terraform.tfstate"
       region = "ap-northeast-3"
   }
