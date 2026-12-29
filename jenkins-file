@@ -1,4 +1,4 @@
-#jenkins-file-for-test
+
 pipeline {
     agent any
 
