@@ -9,7 +9,7 @@ pipeline {
         }
          stage('tf init') {
            steps {
-                sh 'terraform init -reconfigure'
+               sh 'rm -rf .terraform && terraform init'
            }
         }
          stage('tf plan') {
