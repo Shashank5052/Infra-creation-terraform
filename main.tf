@@ -2,14 +2,14 @@ provider "aws" {
 region = "ap-northeast-1"
 }
 
-terraform {
-   backend "s3" {
-      bucket = "terraform-batch-43-jenkins"
-      key    = "state/terraform.tfstate"
-      region = "ap-southeast-2"
-  }
+#terraform {
+ # backend "s3" {
+   #   bucket = "terraform-batch-43-jenkins"
+   #   key    = "state/terraform.tfstate"
+    #  region = "ap-southeast-2"
+ # }
 
-}
+#}
 
 # Create an IAM Role for the EKS Cluster
 resource "aws_iam_role" "eks_cluster_role" {
