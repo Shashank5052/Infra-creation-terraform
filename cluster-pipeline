@@ -9,7 +9,7 @@ pipeline {
         }
          stage('tf init') {
            steps {
-               sh 'terraform init'
+               sh 'terraform init -migrate-state'
            }
         }
          stage('tf plan') {
