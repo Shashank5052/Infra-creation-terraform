@@ -9,7 +9,8 @@ pipeline {
         }
          stage('tf init') {
            steps {
-               sh 'terraform init -reconfigure'
+               sh 'rm -rf .terraform'
+               sh 'terraform init -reconfigure -backend-config="region=ap-southeast-2"'
            }
         }
          stage('tf plan') {
