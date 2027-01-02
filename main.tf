@@ -4,9 +4,9 @@ region = "ap-southeast-1"
 
 terraform {
   backend "s3" {
-    bucket = "terraform-batch-43-jenkins"
+    bucket = "tfstatefile-buck"
     key    = "student-registration/terraform.tfstate" # replace placeholder
-    region = "ap-southeast-2"
+    region = "ap-southeast-1"
   }
 }
 
