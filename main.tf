@@ -5,8 +5,8 @@ region = "ap-southeast-1"
 terraform {
   backend "s3" {
     bucket = "terraform-batch-43-jenkins"
-    key    = "path/to/your/terraform.tfstate" # keep your existing key
-    region = "ap-southeast-2"                # updated from ap-southeast-1
+    key    = "path/to/your/terraform.tfstate" 
+    region = "ap-southeast-1"                
   }
 }
 
